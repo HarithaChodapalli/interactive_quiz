@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Computer Science Quiz Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- SUBJECT SELECTION -->
+
+    <div id="subject-selection" class="card">
+
+        <h1>🚀 Computer Science Quiz Hub</h1>
+
+        <label for="subject">
+            <strong>Choose Topic</strong>
+        </label>
+
+        <br><br>
+
+        <select id="subject">
+
+            <option value="DS">
+                Data Structures
+            </option>
+
+            <option value="JAVA">
+                Java Programming
+            </option>
+
+            <option value="C">
+                C Programming
+            </option>
+
+            <option value="DAA">
+                Design & Analysis of Algorithms
+            </option>
+
+            <option value="ALL">
+                Mixed Quiz
+            </option>
+
+        </select>
+
+        <br><br>
+
+        <button id="start-btn">
+            Start Quiz
+        </button>
+
+    </div>
+
+    <!-- QUIZ CONTAINER -->
+
+    <div id="quiz-container" class="hidden">
+
+        <!-- TOP BAR -->
+
+        <div class="top-bar">
+
+            <span id="question-number">
+                Question 1/15
+            </span>
+
+            <span id="timer">
+                15:00
+            </span>
+
+            <span id="score">
+                Score: 0
+            </span>
+
+        </div>
+
+        <!-- PROGRESS BAR -->
+
+        <div class="progress-container">
+
+            <div id="progress-bar"></div>
+
+        </div>
+
+        <!-- QUESTION PALETTE -->
+
+        <div id="navigation"></div>
+
+        <!-- QUESTION -->
+
+        <h2 id="question"></h2>
+
+        <!-- OPTIONS -->
+
+        <div id="options"></div>
+
+        <!-- FEEDBACK -->
+
+        <div id="feedback"></div>
+
+        <!-- BUTTONS -->
+
+        <div class="buttons">
+
+            <button id="prev-btn">
+                Previous
+            </button>
+
+            <button id="next-btn">
+                Next
+            </button>
+
+        </div>
+
+    </div>
+
+    <!-- RESULT -->
+
+    <div id="result-container" class="hidden"></div>
+
+    <!-- LOAD QUESTION FILES FIRST -->
+
+    <script src="cQuestions.js"></script>
+    <script src="dsQuestions.js"></script>
+    <script src="daaQuestions.js"></script>
+    <script src="javaQuestions.js"></script>
+
+    <!-- LOAD MAIN SCRIPT LAST -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
